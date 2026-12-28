@@ -1,0 +1,19 @@
+{
+  "name": "Meu Estúdio de Partituras",
+  "short_name": "Partituras",
+  "description": "Estúdio interativo de partituras MusicXML, PDF e áudio.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#1e293b",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
